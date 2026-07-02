@@ -1,0 +1,26 @@
+ticker,company_name,sector,market_cap_cr
+RELIANCE,Reliance Industries,Energy,1950000
+TCS,Tata Consultancy Services,Information Technology,1450000
+HDFCBANK,HDFC Bank,Financial Services,1250000
+ICICIBANK,ICICI Bank,Financial Services,850000
+INFY,Infosys,Information Technology,780000
+BHARTIARTL,Bharti Airtel,Telecommunication,700000
+ITC,ITC Limited,Fast Moving Consumer Goods,560000
+LT,Larsen & Toubro,Construction,480000
+SBIN,State Bank of India,Financial Services,720000
+HINDUNILVR,Hindustan Unilever,Fast Moving Consumer Goods,560000
+BAJFINANCE,Bajaj Finance,Financial Services,430000
+MARUTI,Maruti Suzuki India,Automobile,370000
+SUNPHARMA,Sun Pharmaceutical Industries,Healthcare,390000
+TITAN,Titan Company,Consumer Durables,300000
+ULTRACEMCO,UltraTech Cement,Construction Materials,290000
+NTPC,NTPC Limited,Power,320000
+POWERGRID,Power Grid Corporation of India,Power,270000
+AXISBANK,Axis Bank,Financial Services,340000
+KOTAKBANK,Kotak Mahindra Bank,Financial Services,360000
+ASIANPAINT,Asian Paints,Consumer Durables,270000
+WIPRO,Wipro,Information Technology,250000
+ADANIENT,Adani Enterprises,Diversified,290000
+TATAMOTORS,Tata Motors,Automobile,330000
+ONGC,Oil & Natural Gas Corporation,Energy,320000
+COALINDIA,Coal India,Energy,290000
